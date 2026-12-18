@@ -1,0 +1,14 @@
+BORAX OUTROS 2.0 - ANDROID (celular, TV Android e Fire TV)
+
+1) Abra o Android Studio > File > Open > escolha esta pasta (BoraxOutros2).
+2) Espere o "Gradle sync" terminar (ele baixa as bibliotecas na primeira vez).
+3) Para testar: ligue o celular ou a TV pelo cabo/ADB e aperte o botão verde Run (▶).
+4) Para gerar o APK assinado (loja da Amazon / instalar nos clientes):
+   Build > Generate Signed App Bundle / APK > APK > escolha a sua chave .jks
+   (a senha você digita aí no seu computador) > release > Create.
+   O arquivo fica em app/release/app-release.apk
+
+Nome do app: app/src/main/res/values/strings.xml (app_name)
+Versão: app/build.gradle.kts (versionCode e versionName) - a cada nova publicação aumente o versionCode.
+
+Se aparecer algum erro na compilação, copie a mensagem e mande para o Claude.
